@@ -8,6 +8,17 @@ combines the forecasts, pack positioning, flexible-load shifting, hub re-routing
 procurement and storage LP, and dual-based dynamic pricing. Both policies run on identical random draws
 (seed 7). Every KPI, chart and table below is produced by `python run.py`.
 
+## Competition Result — Naukri Campus Engineers' Ring of Honour 2026
+
+| Metric | Result |
+| :--- | :--- |
+| **Round 2 Final Rank** | **All India Rank #117** (Top 500 National Finalist) |
+| **Institute Rank** | **#1 — NIT Rourkela** (1 of 2 finalists from the institute) |
+| **Round 1 Rank** | #2,376 (National) |
+| **Public Leaderboard** | [View Official Round 2 Leaderboard](https://www.naukri.com/campus/contests/scholarship-for-engineering-students/leaderboard) |
+
+![Naukri Campus EROH 2026 Round 2 Leaderboard](./EROH_Round2_Result.jpeg)
+
 ## How to run
 
 ```bash
