@@ -1,6 +1,9 @@
 # EV energy network: AI decision framework (forecast, dispatch, bidding, pricing)
 
-This package answers the case study end to end. It builds a five-year synthetic hourly history for an
+This package presents an end-to-end quantitative solution and simulation framework developed for Round 2
+(Final Case Study Round) of the **Naukri Campus Engineers' Ring of Honour (EROH) 2026**, earning **All India
+Rank #117**. 
+It builds a five-year synthetic hourly history for an
 Indian EV charging and battery-swap operator (5 metro clusters, 1,200 MW, 600 MWh of storage, 900 MW grid,
 ~35% open-access RE). It trains quantile forecasters on years 1-4 and tests them on year 5. It then simulates
 year 5 hour by hour across 120 hubs: once under today's rule-based operation, and once under an AI policy that
@@ -12,9 +15,8 @@ procurement and storage LP, and dual-based dynamic pricing. Both policies run on
 
 | Metric | Result |
 | :--- | :--- |
-| **Round 2 Final Rank** | **All India Rank #117** (Top 500 National Finalist) |
-| **Institute Rank** | **#1 — NIT Rourkela** (1 of 2 finalists from the institute) |
-| **Round 1 Rank** | #2,376 (National) |
+| **Round 2 Final Rank** | **All India Rank #117** (Top 500 National Finalist;Rank #1 from NIT Rourkela) |
+| **Round 1 Rank** | #2,376 National (#21 Institute) |
 | **Public Leaderboard** | [View Official Round 2 Leaderboard](https://www.naukri.com/campus/contests/scholarship-for-engineering-students/leaderboard) |
 
 ![Naukri Campus EROH 2026 Round 2 Leaderboard](./EROH_Round2_Result.jpeg)
